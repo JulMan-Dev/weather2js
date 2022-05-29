@@ -1,0 +1,15 @@
+{
+    "name": "weather2js",
+    "version": "0.0.2",
+    "description": "Fetch weather from \"weather.service.msn.com\"",
+    "main": "dist/index.js",
+    "author": "JulMan-Dev <julman@julman.fr>",
+    "license": "MIT",
+    "dependencies": {
+        "axios": "latest",
+        "xml2js": "latest"
+    },
+    "devDependencies": {
+        "@types/xml2js": "latest"
+    }
+}
