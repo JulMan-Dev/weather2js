@@ -10,6 +10,8 @@
         "xml2js": "latest"
     },
     "devDependencies": {
-        "@types/xml2js": "latest"
+        "@types/bun": "latest",
+        "@types/xml2js": "latest",
+        "zod": "latest"
     }
 }
