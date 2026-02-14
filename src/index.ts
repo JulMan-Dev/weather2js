@@ -72,7 +72,7 @@ export interface WeatherForecast {
     sky: WeatherSky;
     date: Date,
     day: string;
-    sortday: number;
+    shortday: number;
     precip: number;
 }
 
