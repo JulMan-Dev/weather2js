@@ -2,7 +2,7 @@ import axios from 'axios';
 import { parseStringPromise as parseString } from 'xml2js';
 
 const api = axios.create({
-    baseURL: 'http://weather.service.msn.com',
+    baseURL: 'https://weather.service.msn.com',
     responseType: 'text'
 });
 
