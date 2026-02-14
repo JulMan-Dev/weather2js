@@ -1,5 +1,6 @@
 import axios from "axios";
-import { parseStringPromise as parseString } from "xml2js";
+import {parseStringPromise as parseString} from "xml2js";
+import {formatUnits} from "./formatUnits";
 
 const api = axios.create({
     baseURL: "https://weather.service.msn.com",
@@ -74,21 +75,6 @@ export interface WeatherForecast {
     day: string;
     shortday: number;
     precip: number;
-}
-
-function formatUnits<U extends Unit>(unit: U): FormatedUnit<U> {
-    switch (unit) {
-        case "C":
-        case "metric":
-            return "C" as FormatedUnit<U>;
-
-        case "F":
-        case "imperial":
-            return "F" as FormatedUnit<U>;
-
-        default:
-            return "C" as FormatedUnit<U>;
-    }
 }
 
 function sendRequest(options: WeatherOptions) {
